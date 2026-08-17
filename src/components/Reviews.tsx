@@ -23,7 +23,7 @@ export default function Reviews() {
       name: "Aparna Sen",
       role: "Culinary Critic, Travel & Leisure",
       rating: 5,
-      text: "Chakos is a culinary masterstroke. The balance of central Travancore spice profiles in Fontainhas' European architecture is remarkable. The Lockdown Beef Dry Fry is crispy, complex, and absolute perfection.",
+      text: "Chakos is a culinary masterstroke. The balance of central Travancore spice profiles in Fontainhas' European architecture is remarkable. The Lockdown Mutton Dry Fry is crispy, complex, and absolute perfection.",
       avatar: IMAGES.avatars[0],
     },
     {

@@ -66,10 +66,10 @@ export default function InteractiveMenu() {
     },
     {
       id: "menu-kappa",
-      name: "Kappa Biryani (Tapioca & Beef Mash)",
+      name: "Kappa Biryani (Tapioca & Mutton Mash)",
       price: 480,
       category: "mains",
-      description: "A rustic combination of boiled tapioca mashed with spiced beef masala and fried coconut oil.",
+      description: "A rustic combination of boiled tapioca mashed with spiced tender mutton masala and cold-pressed coconut oil.",
       isVeg: false,
       isSpicy: true,
       isSeafood: false,

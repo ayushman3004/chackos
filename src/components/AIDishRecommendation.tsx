@@ -103,12 +103,12 @@ export default function AIDishRecommendation() {
         // everything
         if (answers.flavor === "spicy") {
           dish = {
-            id: "sig-bdf",
-            name: "Lockdown Beef Dry Fry (BDF)",
-            price: 490,
-            description: "Crispy beef chunks roasted with crushed spices, thin fried coconut slices (thengacoth), and an abundance of fresh curry leaves.",
-            image: IMAGES.dishes.beefFry,
-            reason: "You wanted a spicy, festive feast. Our signature Beef Dry Fry is crispy, packed with kanthari chillies, and fried coconut chips—perfect for celebration.",
+            id: "sig-mdf",
+            name: "Lockdown Mutton Dry Fry (MDF)",
+            price: 520,
+            description: "Tender slow-cooked mutton chunks roasted with crushed spices, thin fried coconut slices (thengacoth), and an abundance of fresh curry leaves.",
+            image: IMAGES.dishes.muttonFry,
+            reason: "You wanted a spicy, festive feast. Our signature Mutton Dry Fry is slow-roasted, packed with kanthari chillies, and fried coconut chips—perfect for celebration.",
           };
         } else if (answers.flavor === "sweet") {
           dish = {
@@ -125,7 +125,7 @@ export default function AIDishRecommendation() {
             name: "Malabar Chicken Curry",
             price: 460,
             description: "Tender chicken simmered in a roasted coconut paste gravy, scented with star anise and fennel.",
-            image: IMAGES.dishes.biryani,
+            image: IMAGES.dishes.chickenRoast,
             reason: "For a comforting, slow-cooked gravy dish, our Malabar Chicken Curry contains aromatic spices toasted to golden perfection.",
           };
         }
@@ -152,7 +152,7 @@ export default function AIDishRecommendation() {
       question: t("aiQuestion2"),
       field: "diet",
       options: [
-        { value: "all", label: "Eat Everything (Beef, Chicken, Seafood & Greens)" },
+        { value: "all", label: "Eat Everything (Mutton, Chicken, Seafood & Greens)" },
         { value: "seafood", label: "Seafood Only (Fresh Catch Coastal Favorites)" },
         { value: "veg", label: "100% Vegetarian (Plant-Based Comforts)" },
       ],
